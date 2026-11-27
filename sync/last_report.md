@@ -1,19 +1,172 @@
 # Library sync report
 
-Run: 2026-11-17 23:24 UTC
+Run: 2026-11-27 00:16 UTC
 
-## Added (1)
-- Windows : AL_Standard Overlooking Awning Windows (48 types)
+## Added (49)
+- Bath Room / Aplace - Advantage : Bath Shower Mixer - Phoenix Vivid Slimline SwitchMix VS2800 (5 types)
+- Bath Room / Aplace - Advantage : Bath Spout - Phoenix Vivid Slimline Curved 230mm VS7640-00 (3 types)
+- Bath Room / Aplace - Advantage : Freestanding Bath - Clark Round 1600mm CL50006 (2 types)
+- Bath Room / Aplace - Advantage : Towel Rails & Toilet Roll Holders - Phoenix Festival and Radii (39 types)
+- Bath Room / Aplace - Essential : Bath - Caroma Origin 1500 Left Hand Corner OR5LHCW (1 types)
+- Bath Room / Aplace - Essential : Bath - Caroma Origin 1700 Right Hand Corner OR7RHCW (2 types)
+- Bath Room / Aplace - Essential : Bath Shower Mixer - Phoenix Ivy MKII 154-7805-00 (2 types)
+- Bath Room / Aplace - Essential : Towel Rails & Toilet Roll Holders - Phoenix Festival and Radii (39 types)
+- Bath Room / Glenvill Homes - Classic : Bath - Caroma Origin 1500 Left Hand Corner OR5LHCW (1 types)
+- Bath Room / Glenvill Homes - Classic : Bath - Caroma Origin 1700 Right Hand Corner OR7RHCW (2 types)
+- Bath Room / Glenvill Homes - Classic : Bath Shower Mixer - Phoenix Vivid Slimline SwitchMix VS2800 (5 types)
+- Bath Room / Glenvill Homes - Classic : Bath Spout - Phoenix Vivid Slimline Curved 230mm VS7640-00 (3 types)
+- Bath Room / Glenvill Homes - Prestige : Bath Shower Mixer - Phoenix Vivid Slimline SwitchMix VS2800 (5 types)
+- Bath Room / Mayde Home - Elevate : Basin - Reece Roca The Gap Semi-Inset 450mm 9506764 (2 types)
+- Bath Room / Mayde Home - Elevate : Basin Mixer - Reece Mizu Drift Straight 2267195 (6 types)
+- Bath Room / Mayde Home - Elevate : Bath Shower Mixer - Reece Mizu Drift 2267361 (6 types)
+- Bath Room / Mayde Home - Elevate : Bath Spout - Reece Mizu Drift Curved 250mm 2267210 (26 types)
+- Bath Room / Mayde Home - Elevate : Bottle Trap - Reece Mizu Drift 40mm 2262546 (9 types)
+- Bath Room / Mayde Home - Elevate : Corner Bath - Reece Posh Solus Freestanding 1500mm 1722001 (2 types)
+- Bath Room / Mayde Home - Elevate : Double Towel Rail - Reece Mizu Drift 900mm 9502116 (15 types)
+- Bath Room / Mayde Home - Elevate : Hand Towel Rail - Reece Mizu Drift 300mm 9501322 (21 types)
+- Bath Room / Mayde Home - Elevate : Rail Shower - Reece Mizu Drift Twin Rail 4205576 (6 types)
+- Bath Room / Mayde Home - Elevate : Robe Hook - Reece Mizu Drift 2202021 (5 types)
+- Bath Room / Mayde Home - Elevate : Shower Shelf - Reece Mizu Drift 2269166 (6 types)
+- Bath Room / Mayde Home - Elevate : Toilet Roll Holder - Reece Mizu Drift 9504247 (5 types)
+- Bath Room / Mayde Home - Elevate : Toilet Suite - Reece Posh Domaine Rimless 9509218 (2 types)
+- Bath Room / Mayde Home - Starter : Bath Shower Mixer - Reece Base MK2 9503410 (1 types)
+- Bath Room / Mayde Home - Starter : Bath Spout - Reece Mizu Drift Curved 250mm 2267210 (26 types)
+- Bath Room / Mayde Home - Starter : Bottle Trap - Reece Mizu Drift 40mm 2262546 (9 types)
+- Bath Room / Mayde Home - Starter : Double Towel Rail - Reece Base 800mm 9503331 (2 types)
+- Bath Room / Mayde Home - Starter : Inset Bath - Reece Posh Solus MK2 1520mm With Hob (1 types)
+- Bath Room / Mayde Home - Starter : Rail Shower - Base MK2 Single Rail 33097 (1 types)
+- Bath Room / Mayde Home - Starter : Reece_Accessory_Base_Towel Ring (2 types)
+- Bath Room / Mayde Home - Starter : Robe Hook - Reece Base 9503324 (2 types)
+- Bath Room / Mayde Home - Starter : Shower Shelf - Reece Mizu Drift 2269166 (6 types)
+- Bath Room / Mayde Home - Starter : Toilet Roll Holder - Reece Base 9503325 (2 types)
+- Bath Room : Reece_Toilet_Posh_Solus_Square Close Coupled_S trap (1 types)
+- Kitchen / Aplace - Essential : Cooktop - Haier 60cm Induction HCI604TB3 (2 types)
+- Kitchen / Mayde Home - Elevate : Dishwasher - Fisher & Paykel Freestanding DW60FC1B2 (2 types)
+- Kitchen / Mayde Home - Elevate : Kitchen Pull-Out Mixer - Reece Mizu Drift 2265801 (6 types)
+- Kitchen / Mayde Home - Elevate : Kitchen Sink - Reece Memo Oscar Double Bowl 36364 (1 types)
+- Kitchen / Mayde Home - Elevate : Kitchen Sink - Reece Memo Oscar Single Bowl 36360 (1 types)
+- Kitchen / Mayde Home - Starter : Kitchen Sink - Reece Posh Bristol Double Bowl 35006 (2 types)
+- Kitchen / Mayde Home - Starter : Sink Mixer - Reece Mizu Drift Gooseneck 2265797 (5 types)
+- Laundry / Aplace - Advantage : Laundry Trough - Clark Single 45L 8520 (1 types)
+- Laundry / Glenvill Homes - Classic : Laundry Trough - Clark Single 45L 8520 (1 types)
+- Laundry / Glenvill Homes - Prestige : Laundry Carrier - Hafele Hailo 45 502.72.722 (1 types)
+- Laundry / Glenvill Homes - Prestige : Laundry Trough - Clark Single 45L 8520 (1 types)
+- Laundry / Mayde Home - Elevate : Sink Mixer - Reece Mizu Drift Gooseneck 2265797 (5 types)
 
-## Updated (file changed) (0)
+## Updated (file changed) (4)
+- Doors : Entry Door_HUME Timber_HiLite (7 types)
+- Doors : Entry Door_HUME Timber_No Sidelights (7 types)
+- Doors : Entry Door_Timber_1 Sidelight (5 types)
+- Doors : Entry Door_Timber_No Sidelights (9 types)
 
 ## Moved / renamed folder (0)
 
 ## Failed to extract (0)
 
-## Copied to the SharePoint library folder (uploads by itself) (0)
+## Copied to the SharePoint library folder (uploads by itself) (53)
+- added Bath Room/Aplace Spec Familes/Advantage/Bath Shower Mixer - Phoenix Vivid Slimline SwitchMix VS2800.rfa
+- added Bath Room/Aplace Spec Familes/Advantage/Bath Spout - Phoenix Vivid Slimline Curved 230mm VS7640-00.rfa
+- added Bath Room/Aplace Spec Familes/Advantage/Freestanding Bath - Clark Round 1600mm CL50006.rfa
+- added Bath Room/Aplace Spec Familes/Advantage/Towel Rails & Toilet Roll Holders - Phoenix Festival and Radii.rfa
+- added Bath Room/Aplace Spec Familes/Essential/Bath - Caroma Origin 1500 Left Hand Corner OR5LHCW.rfa
+- added Bath Room/Aplace Spec Familes/Essential/Bath - Caroma Origin 1700 Right Hand Corner OR7RHCW.rfa
+- added Bath Room/Aplace Spec Familes/Essential/Bath Shower Mixer - Phoenix Ivy MKII 154-7805-00.rfa
+- added Bath Room/Aplace Spec Familes/Essential/Towel Rails & Toilet Roll Holders - Phoenix Festival and Radii.rfa
+- added Bath Room/GH Spec Families/Classic/Bath - Caroma Origin 1500 Left Hand Corner OR5LHCW.rfa
+- added Bath Room/GH Spec Families/Classic/Bath - Caroma Origin 1700 Right Hand Corner OR7RHCW.rfa
+- added Bath Room/GH Spec Families/Classic/Bath Shower Mixer - Phoenix Vivid Slimline SwitchMix VS2800.rfa
+- added Bath Room/GH Spec Families/Classic/Bath Spout - Phoenix Vivid Slimline Curved 230mm VS7640-00.rfa
+- added Bath Room/GH Spec Families/Prestige/Bath Shower Mixer - Phoenix Vivid Slimline SwitchMix VS2800.rfa
+- added Bath Room/Mayde Spec Families/Elevate/Basin - Reece Roca The Gap Semi-Inset 450mm 9506764.rfa
+- added Bath Room/Mayde Spec Families/Elevate/Basin Mixer - Reece Mizu Drift Straight 2267195.rfa
+- added Bath Room/Mayde Spec Families/Elevate/Bath Shower Mixer - Reece Mizu Drift 2267361.rfa
+- added Bath Room/Mayde Spec Families/Elevate/Bath Spout - Reece Mizu Drift Curved 250mm 2267210.rfa
+- added Bath Room/Mayde Spec Families/Elevate/Bottle Trap - Reece Mizu Drift 40mm 2262546.rfa
+- added Bath Room/Mayde Spec Families/Elevate/Corner Bath - Reece Posh Solus Freestanding 1500mm 1722001.rfa
+- added Bath Room/Mayde Spec Families/Elevate/Double Towel Rail - Reece Mizu Drift 900mm 9502116.rfa
+- added Bath Room/Mayde Spec Families/Elevate/Hand Towel Rail - Reece Mizu Drift 300mm 9501322.rfa
+- added Bath Room/Mayde Spec Families/Elevate/Rail Shower - Reece Mizu Drift Twin Rail 4205576.rfa
+- added Bath Room/Mayde Spec Families/Elevate/Robe Hook - Reece Mizu Drift 2202021.rfa
+- added Bath Room/Mayde Spec Families/Elevate/Shower Shelf - Reece Mizu Drift 2269166.rfa
+- added Bath Room/Mayde Spec Families/Elevate/Toilet Roll Holder - Reece Mizu Drift 9504247.rfa
+- added Bath Room/Mayde Spec Families/Elevate/Toilet Suite - Reece Posh Domaine Rimless 9509218.rfa
+- added Bath Room/Mayde Spec Families/Starter/Bath Shower Mixer - Reece Base MK2 9503410.rfa
+- added Bath Room/Mayde Spec Families/Starter/Bath Spout - Reece Mizu Drift Curved 250mm 2267210.rfa
+- added Bath Room/Mayde Spec Families/Starter/Bottle Trap - Reece Mizu Drift 40mm 2262546.rfa
+- added Bath Room/Mayde Spec Families/Starter/Double Towel Rail - Reece Base 800mm 9503331.rfa
+- added Bath Room/Mayde Spec Families/Starter/Inset Bath - Reece Posh Solus MK2 1520mm With Hob.rfa
+- added Bath Room/Mayde Spec Families/Starter/Rail Shower - Base MK2 Single Rail 33097.rfa
+- added Bath Room/Mayde Spec Families/Starter/Reece_Accessory_Base_Towel Ring.rfa
+- added Bath Room/Mayde Spec Families/Starter/Robe Hook - Reece Base 9503324.rfa
+- added Bath Room/Mayde Spec Families/Starter/Shower Shelf - Reece Mizu Drift 2269166.rfa
+- added Bath Room/Mayde Spec Families/Starter/Toilet Roll Holder - Reece Base 9503325.rfa
+- added Bath Room/Reece_Toilet_Posh_Solus_Square Close Coupled_S trap.rfa
+- added Kitchen/Aplace Spec Families/Essential/Cooktop - Haier 60cm Induction HCI604TB3.rfa
+- added Kitchen/Mayde Spec Families/Elevate/Dishwasher - Fisher & Paykel Freestanding DW60FC1B2.rfa
+- added Kitchen/Mayde Spec Families/Elevate/Kitchen Pull-Out Mixer - Reece Mizu Drift 2265801.rfa
+- added Kitchen/Mayde Spec Families/Elevate/Kitchen Sink - Reece Memo Oscar Double Bowl 36364.rfa
+- added Kitchen/Mayde Spec Families/Elevate/Kitchen Sink - Reece Memo Oscar Single Bowl 36360.rfa
+- added Kitchen/Mayde Spec Families/Starter/Kitchen Sink - Reece Posh Bristol Double Bowl 35006.rfa
+- added Kitchen/Mayde Spec Families/Starter/Sink Mixer - Reece Mizu Drift Gooseneck 2265797.rfa
+- added Laundry/Aplace Spec Families/Advantage/Laundry Trough - Clark Single 45L 8520.rfa
+- added Laundry/GH Spec Families/Classic/Laundry Trough - Clark Single 45L 8520.rfa
+- added Laundry/GH Spec Families/Prestige/Laundry Carrier - Hafele Hailo 45 502.72.722.rfa
+- added Laundry/GH Spec Families/Prestige/Laundry Trough - Clark Single 45L 8520.rfa
+- added Laundry/Mayde Spec Families/Elevate/Sink Mixer - Reece Mizu Drift Gooseneck 2265797.rfa
+- updated Doors/Entry Doors/Entry Door_HUME Timber_HiLite.rfa
+- updated Doors/Entry Doors/Entry Door_HUME Timber_No Sidelights.rfa
+- updated Doors/Entry Doors/Entry Door_Timber_1 Sidelight.rfa
+- updated Doors/Entry Doors/Entry Door_Timber_No Sidelights.rfa
 
-## Product photo found automatically (1)
-- AL_Standard Overlooking Awning Windows  <-  sync/photos
+## Product photo found automatically (33)
+- Bath Shower Mixer - Phoenix Vivid Slimline SwitchMix VS2800  <-  Specification Images
+- Bath Spout - Phoenix Vivid Slimline Curved 230mm VS7640-00  <-  Specification Images
+- Towel Rails & Toilet Roll Holders - Phoenix Festival and Radii  <-  Specification Images
+- Bath - Caroma Origin 1500 Left Hand Corner OR5LHCW  <-  Specification Images
+- Bath - Caroma Origin 1700 Right Hand Corner OR7RHCW  <-  Specification Images
+- Towel Rails & Toilet Roll Holders - Phoenix Festival and Radii  <-  Specification Images
+- Bath - Caroma Origin 1500 Left Hand Corner OR5LHCW  <-  Specification Images
+- Bath - Caroma Origin 1700 Right Hand Corner OR7RHCW  <-  Specification Images
+- Bath Shower Mixer - Phoenix Vivid Slimline SwitchMix VS2800  <-  Specification Images
+- Bath Spout - Phoenix Vivid Slimline Curved 230mm VS7640-00  <-  Specification Images
+- Bath Shower Mixer - Phoenix Vivid Slimline SwitchMix VS2800  <-  Specification Images
+- Basin - Reece Roca The Gap Semi-Inset 450mm 9506764  <-  Specification Images
+- Basin Mixer - Reece Mizu Drift Straight 2267195  <-  Specification Images
+- Bath Shower Mixer - Reece Mizu Drift 2267361  <-  Specification Images
+- Bath Spout - Reece Mizu Drift Curved 250mm 2267210  <-  Specification Images
+- Bottle Trap - Reece Mizu Drift 40mm 2262546  <-  Specification Images
+- Corner Bath - Reece Posh Solus Freestanding 1500mm 1722001  <-  Specification Images
+- Double Towel Rail - Reece Mizu Drift 900mm 9502116  <-  Specification Images
+- Hand Towel Rail - Reece Mizu Drift 300mm 9501322  <-  Specification Images
+- Rail Shower - Reece Mizu Drift Twin Rail 4205576  <-  Specification Images
+- Robe Hook - Reece Mizu Drift 2202021  <-  Specification Images
+- Shower Shelf - Reece Mizu Drift 2269166  <-  Specification Images
+- Toilet Suite - Reece Posh Domaine Rimless 9509218  <-  Specification Images
+- Bath Shower Mixer - Reece Base MK2 9503410  <-  Specification Images
+- Bath Spout - Reece Mizu Drift Curved 250mm 2267210  <-  Specification Images
+- Bottle Trap - Reece Mizu Drift 40mm 2262546  <-  Specification Images
+- Double Towel Rail - Reece Base 800mm 9503331  <-  Specification Images
+- Rail Shower - Base MK2 Single Rail 33097  <-  Specification Images
+- Robe Hook - Reece Base 9503324  <-  Specification Images
+- Shower Shelf - Reece Mizu Drift 2269166  <-  Specification Images
+- Toilet Roll Holder - Reece Base 9503325  <-  Specification Images
+- Sink Mixer - Reece Mizu Drift Gooseneck 2265797  <-  Specification Images
+- Sink Mixer - Reece Mizu Drift Gooseneck 2265797  <-  Specification Images
 
-## No product photo (card shows the plan view) - drop a picture in sync/photos/<id>.jpg to fix (0)
+## No product photo (card shows the plan view) - drop a picture in sync/photos/<id>.jpg to fix (16)
+- Freestanding Bath - Clark Round 1600mm CL50006
+- Bath Shower Mixer - Phoenix Ivy MKII 154-7805-00 (found Phoenix_Ivy MKII_154-7805-00.webp but could not convert it)
+- Toilet Roll Holder - Reece Mizu Drift 9504247
+- Inset Bath - Reece Posh Solus MK2 1520mm With Hob
+- Reece_Accessory_Base_Towel Ring
+- Reece_Toilet_Posh_Solus_Square Close Coupled_S trap
+- Cooktop - Haier 60cm Induction HCI604TB3
+- Dishwasher - Fisher & Paykel Freestanding DW60FC1B2
+- Kitchen Pull-Out Mixer - Reece Mizu Drift 2265801
+- Kitchen Sink - Reece Memo Oscar Double Bowl 36364
+- Kitchen Sink - Reece Memo Oscar Single Bowl 36360
+- Kitchen Sink - Reece Posh Bristol Double Bowl 35006
+- Laundry Trough - Clark Single 45L 8520
+- Laundry Trough - Clark Single 45L 8520
+- Laundry Carrier - Hafele Hailo 45 502.72.722
+- Laundry Trough - Clark Single 45L 8520

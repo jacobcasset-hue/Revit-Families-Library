@@ -101,7 +101,7 @@ function scanDisk() {
       if (!/\.rfa$/i.test(e.name)) continue;
       if (/\.\d{4}\.rfa$/i.test(e.name)) continue; // Revit backup file
       const full = norm(p);
-      const rel = relPath(full).toLowerCase();
+      const rel = '/' + relPath(full).toLowerCase(); // leading / so "/superseded/" also matches a top-level folder
       if (ignore.some(s => rel.indexOf(s) >= 0)) continue;
       const st = fs.statSync(p);
       out.push({ full: full, rel: relPath(full), mtime: Math.floor(st.mtimeMs), size: st.size });

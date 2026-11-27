@@ -39,27 +39,27 @@
   },
   "doors/entry doors/entry door_hume timber_hilite.rfa": {
    "id": "edht1",
-   "mtime": 1777359608147,
-   "size": 3637248,
-   "syncedAt": 1789394399000
+   "mtime": 1795145361589,
+   "size": 4026368,
+   "syncedAt": 1795738514529
   },
   "doors/entry doors/entry door_hume timber_no sidelights.rfa": {
    "id": "edhn1",
-   "mtime": 1777359566301,
-   "size": 3698688,
-   "syncedAt": 1789394399000
+   "mtime": 1795143940836,
+   "size": 2760704,
+   "syncedAt": 1795738514529
   },
   "doors/entry doors/entry door_timber_1 sidelight.rfa": {
    "id": "edt1",
-   "mtime": 1777359853344,
-   "size": 5369856,
-   "syncedAt": 1789394399000
+   "mtime": 1795147608772,
+   "size": 4411392,
+   "syncedAt": 1795738514529
   },
   "doors/entry doors/entry door_timber_no sidelights.rfa": {
    "id": "edtn1",
-   "mtime": 1791867290722,
-   "size": 3633152,
-   "syncedAt": 1789394399000
+   "mtime": 1795570759333,
+   "size": 4046848,
+   "syncedAt": 1795738514529
   },
   "doors/external doors/external flush door_laundry_single.rfa": {
    "id": "efdl1",
@@ -2304,7 +2304,301 @@
    "mtime": 1794957543092,
    "size": 2838528,
    "syncedAt": 1794957861894
+  },
+  "bath room/aplace spec familes/advantage/bath shower mixer - phoenix vivid slimline switchmix vs2800.rfa": {
+   "id": "nf290",
+   "mtime": 1753147192273,
+   "size": 708608,
+   "syncedAt": 1795738514529
+  },
+  "bath room/aplace spec familes/advantage/bath spout - phoenix vivid slimline curved 230mm vs7640-00.rfa": {
+   "id": "nf291",
+   "mtime": 1753147190899,
+   "size": 937984,
+   "syncedAt": 1795738514529
+  },
+  "bath room/aplace spec familes/advantage/freestanding bath - clark round 1600mm cl50006.rfa": {
+   "id": "nf292",
+   "mtime": 1753147191093,
+   "size": 647168,
+   "syncedAt": 1795738514529
+  },
+  "bath room/aplace spec familes/advantage/towel rails & toilet roll holders - phoenix festival and radii.rfa": {
+   "id": "nf293",
+   "mtime": 1763010312110,
+   "size": 3432448,
+   "syncedAt": 1795738514529
+  },
+  "bath room/aplace spec familes/essential/bath - caroma origin 1500 left hand corner or5lhcw.rfa": {
+   "id": "nf294",
+   "mtime": 1753147191125,
+   "size": 1400832,
+   "syncedAt": 1795738514529
+  },
+  "bath room/aplace spec familes/essential/bath - caroma origin 1700 right hand corner or7rhcw.rfa": {
+   "id": "nf295",
+   "mtime": 1753147191236,
+   "size": 565248,
+   "syncedAt": 1795738514529
+  },
+  "bath room/aplace spec familes/essential/bath shower mixer - phoenix ivy mkii 154-7805-00.rfa": {
+   "id": "nf296",
+   "mtime": 1753147192211,
+   "size": 819200,
+   "syncedAt": 1795738514529
+  },
+  "bath room/aplace spec familes/essential/towel rails & toilet roll holders - phoenix festival and radii.rfa": {
+   "id": "nf297",
+   "mtime": 1763010312110,
+   "size": 3432448,
+   "syncedAt": 1795738514529
+  },
+  "bath room/gh spec families/classic/bath - caroma origin 1500 left hand corner or5lhcw.rfa": {
+   "id": "nf298",
+   "mtime": 1753147191125,
+   "size": 1400832,
+   "syncedAt": 1795738514529
+  },
+  "bath room/gh spec families/classic/bath - caroma origin 1700 right hand corner or7rhcw.rfa": {
+   "id": "nf299",
+   "mtime": 1753147191236,
+   "size": 565248,
+   "syncedAt": 1795738514529
+  },
+  "bath room/gh spec families/classic/bath shower mixer - phoenix vivid slimline switchmix vs2800.rfa": {
+   "id": "nf300",
+   "mtime": 1753147192273,
+   "size": 708608,
+   "syncedAt": 1795738514529
+  },
+  "bath room/gh spec families/classic/bath spout - phoenix vivid slimline curved 230mm vs7640-00.rfa": {
+   "id": "nf301",
+   "mtime": 1753147190899,
+   "size": 937984,
+   "syncedAt": 1795738514529
+  },
+  "bath room/gh spec families/prestige/bath shower mixer - phoenix vivid slimline switchmix vs2800.rfa": {
+   "id": "nf302",
+   "mtime": 1753147192273,
+   "size": 708608,
+   "syncedAt": 1795738514529
+  },
+  "bath room/mayde spec families/elevate/basin - reece roca the gap semi-inset 450mm 9506764.rfa": {
+   "id": "nf303",
+   "mtime": 1795737215198,
+   "size": 548864,
+   "syncedAt": 1795738514529
+  },
+  "bath room/mayde spec families/elevate/basin mixer - reece mizu drift straight 2267195.rfa": {
+   "id": "nf304",
+   "mtime": 1795737214557,
+   "size": 704512,
+   "syncedAt": 1795738514529
+  },
+  "bath room/mayde spec families/elevate/bath shower mixer - reece mizu drift 2267361.rfa": {
+   "id": "nf305",
+   "mtime": 1795737217516,
+   "size": 614400,
+   "syncedAt": 1795738514529
+  },
+  "bath room/mayde spec families/elevate/bath spout - reece mizu drift curved 250mm 2267210.rfa": {
+   "id": "nf306",
+   "mtime": 1795737209361,
+   "size": 647168,
+   "syncedAt": 1795738514529
+  },
+  "bath room/mayde spec families/elevate/bottle trap - reece mizu drift 40mm 2262546.rfa": {
+   "id": "nf307",
+   "mtime": 1795737208078,
+   "size": 585728,
+   "syncedAt": 1795738514529
+  },
+  "bath room/mayde spec families/elevate/corner bath - reece posh solus freestanding 1500mm 1722001.rfa": {
+   "id": "nf308",
+   "mtime": 1795737216717,
+   "size": 2678784,
+   "syncedAt": 1795738514529
+  },
+  "bath room/mayde spec families/elevate/double towel rail - reece mizu drift 900mm 9502116.rfa": {
+   "id": "nf309",
+   "mtime": 1795737219049,
+   "size": 512000,
+   "syncedAt": 1795738514529
+  },
+  "bath room/mayde spec families/elevate/hand towel rail - reece mizu drift 300mm 9501322.rfa": {
+   "id": "nf310",
+   "mtime": 1795737219644,
+   "size": 532480,
+   "syncedAt": 1795738514529
+  },
+  "bath room/mayde spec families/elevate/rail shower - reece mizu drift twin rail 4205576.rfa": {
+   "id": "nf311",
+   "mtime": 1795737218297,
+   "size": 3088384,
+   "syncedAt": 1795738514529
+  },
+  "bath room/mayde spec families/elevate/robe hook - reece mizu drift 2202021.rfa": {
+   "id": "nf312",
+   "mtime": 1795737220833,
+   "size": 450560,
+   "syncedAt": 1795738514529
+  },
+  "bath room/mayde spec families/elevate/shower shelf - reece mizu drift 2269166.rfa": {
+   "id": "nf313",
+   "mtime": 1795737213805,
+   "size": 544768,
+   "syncedAt": 1795738514529
+  },
+  "bath room/mayde spec families/elevate/toilet roll holder - reece mizu drift 9504247.rfa": {
+   "id": "nf314",
+   "mtime": 1795737220223,
+   "size": 462848,
+   "syncedAt": 1795738514529
+  },
+  "bath room/mayde spec families/elevate/toilet suite - reece posh domaine rimless 9509218.rfa": {
+   "id": "nf315",
+   "mtime": 1795737215887,
+   "size": 761856,
+   "syncedAt": 1795738514529
+  },
+  "bath room/mayde spec families/starter/bath shower mixer - reece base mk2 9503410.rfa": {
+   "id": "nf316",
+   "mtime": 1795737210034,
+   "size": 970752,
+   "syncedAt": 1795738514529
+  },
+  "bath room/mayde spec families/starter/bath spout - reece mizu drift curved 250mm 2267210.rfa": {
+   "id": "nf317",
+   "mtime": 1795737208719,
+   "size": 647168,
+   "syncedAt": 1795738514529
+  },
+  "bath room/mayde spec families/starter/bottle trap - reece mizu drift 40mm 2262546.rfa": {
+   "id": "nf318",
+   "mtime": 1795737207406,
+   "size": 585728,
+   "syncedAt": 1795738514529
+  },
+  "bath room/mayde spec families/starter/double towel rail - reece base 800mm 9503331.rfa": {
+   "id": "nf319",
+   "mtime": 1795737210880,
+   "size": 4030464,
+   "syncedAt": 1795738514529
+  },
+  "bath room/mayde spec families/starter/inset bath - reece posh solus mk2 1520mm with hob.rfa": {
+   "id": "nf320",
+   "mtime": 1794965346312,
+   "size": 4702208,
+   "syncedAt": 1795738514529
+  },
+  "bath room/mayde spec families/starter/rail shower - base mk2 single rail 33097.rfa": {
+   "id": "nf321",
+   "mtime": 1794976950817,
+   "size": 671744,
+   "syncedAt": 1795738514529
+  },
+  "bath room/mayde spec families/starter/reece_accessory_base_towel ring.rfa": {
+   "id": "nf322",
+   "mtime": 1795041210032,
+   "size": 1970176,
+   "syncedAt": 1795738514529
+  },
+  "bath room/mayde spec families/starter/robe hook - reece base 9503324.rfa": {
+   "id": "nf323",
+   "mtime": 1795737212460,
+   "size": 1449984,
+   "syncedAt": 1795738514529
+  },
+  "bath room/mayde spec families/starter/shower shelf - reece mizu drift 2269166.rfa": {
+   "id": "nf324",
+   "mtime": 1795737213164,
+   "size": 544768,
+   "syncedAt": 1795738514529
+  },
+  "bath room/mayde spec families/starter/toilet roll holder - reece base 9503325.rfa": {
+   "id": "nf325",
+   "mtime": 1795737211709,
+   "size": 1138688,
+   "syncedAt": 1795738514529
+  },
+  "bath room/reece_toilet_posh_solus_square close coupled_s trap.rfa": {
+   "id": "nf326",
+   "mtime": 1794962697445,
+   "size": 1671168,
+   "syncedAt": 1795738514529
+  },
+  "kitchen/aplace spec families/essential/cooktop - haier 60cm induction hci604tb3.rfa": {
+   "id": "nf327",
+   "mtime": 1753147195627,
+   "size": 696320,
+   "syncedAt": 1795738514529
+  },
+  "kitchen/mayde spec families/elevate/dishwasher - fisher & paykel freestanding dw60fc1b2.rfa": {
+   "id": "nf328",
+   "mtime": 1795737225012,
+   "size": 11886592,
+   "syncedAt": 1795738514529
+  },
+  "kitchen/mayde spec families/elevate/kitchen pull-out mixer - reece mizu drift 2265801.rfa": {
+   "id": "nf329",
+   "mtime": 1795737222335,
+   "size": 790528,
+   "syncedAt": 1795738514529
+  },
+  "kitchen/mayde spec families/elevate/kitchen sink - reece memo oscar double bowl 36364.rfa": {
+   "id": "nf330",
+   "mtime": 1795737223070,
+   "size": 1601536,
+   "syncedAt": 1795738514529
+  },
+  "kitchen/mayde spec families/elevate/kitchen sink - reece memo oscar single bowl 36360.rfa": {
+   "id": "nf331",
+   "mtime": 1795737223805,
+   "size": 1093632,
+   "syncedAt": 1795738514529
+  },
+  "kitchen/mayde spec families/starter/kitchen sink - reece posh bristol double bowl 35006.rfa": {
+   "id": "nf332",
+   "mtime": 1795737221569,
+   "size": 2428928,
+   "syncedAt": 1795738514529
+  },
+  "kitchen/mayde spec families/starter/sink mixer - reece mizu drift gooseneck 2265797.rfa": {
+   "id": "nf333",
+   "mtime": 1759899971240,
+   "size": 999424,
+   "syncedAt": 1795738514529
+  },
+  "laundry/aplace spec families/advantage/laundry trough - clark single 45l 8520.rfa": {
+   "id": "nf334",
+   "mtime": 1753147191756,
+   "size": 1916928,
+   "syncedAt": 1795738514529
+  },
+  "laundry/gh spec families/classic/laundry trough - clark single 45l 8520.rfa": {
+   "id": "nf335",
+   "mtime": 1753147191756,
+   "size": 1916928,
+   "syncedAt": 1795738514529
+  },
+  "laundry/gh spec families/prestige/laundry carrier - hafele hailo 45 502.72.722.rfa": {
+   "id": "nf336",
+   "mtime": 1753147178790,
+   "size": 1859584,
+   "syncedAt": 1795738514529
+  },
+  "laundry/gh spec families/prestige/laundry trough - clark single 45l 8520.rfa": {
+   "id": "nf337",
+   "mtime": 1753147191756,
+   "size": 1916928,
+   "syncedAt": 1795738514529
+  },
+  "laundry/mayde spec families/elevate/sink mixer - reece mizu drift gooseneck 2265797.rfa": {
+   "id": "nf338",
+   "mtime": 1759899971240,
+   "size": 999424,
+   "syncedAt": 1795738514529
   }
  },
- "lastSync": "2026-11-17T23:24:21.894Z"
+ "lastSync": "2026-11-27T00:15:14.529Z"
 }

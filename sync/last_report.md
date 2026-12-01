@@ -1,6 +1,6 @@
 # Library sync report
 
-Run: 2026-12-01 03:27 UTC
+Run: 2026-12-01 03:52 UTC
 
 ## Added (2)
 - Doors : AL_Boutique Bifold Door (148 types)
@@ -12,12 +12,10 @@ Run: 2026-12-01 03:27 UTC
 
 ## Failed to extract (0)
 
-## Copied to the SharePoint library folder (uploads by itself) (2)
-- added Doors/A&L/AL_Boutique Bifold Door.rfa
-- added Doors/Internal Door/Internal Timber Bi Fold Door_EQ.rfa
+## Copied to the SharePoint library folder (uploads by itself) (0)
 
-## Product photo found automatically (0)
+## Product photo found automatically (1)
+- AL_Boutique Bifold Door  <-  sync/photos
 
-## No product photo (card shows the plan view) - drop a picture in sync/photos/<id>.jpg to fix (2)
-- AL_Boutique Bifold Door
+## No product photo (card shows the plan view) - drop a picture in sync/photos/<id>.jpg to fix (1)
 - Internal Timber Bi Fold Door_EQ

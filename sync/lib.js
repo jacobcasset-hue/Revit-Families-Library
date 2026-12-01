@@ -17,7 +17,7 @@ function writeJson(p, obj, pretty) {
 
 // Big per-family maps (meshes, plan images) are split over numbered files so each stays under the 16 MB
 // artifact file limit: name.json, name_2.json ... name_<parts>.json. index.html loads every part.
-const SPLIT_PARTS = { 'mesh_type_sync.json': 6, 'family_images_type_sync.json': 3 };
+const SPLIT_PARTS = { 'mesh_type_sync.json': 8, 'family_images_type_sync.json': 3 };
 const SPLIT_MAX_BYTES = 12 * 1024 * 1024;
 // Heavy meshes (manufacturer sinks, tanks) are thinned by vertex clustering instead of dropped: points are snapped
 // to a grid, triangles that collapse are removed, and the grid grows until the mesh fits under maxVerts.

@@ -2619,10 +2619,22 @@
   },
   "shelving/robe shelf_u shape.rfa": {
    "id": "nf342",
-   "mtime": 1796171814636,
-   "size": 1114112,
-   "syncedAt": 1796341079203
+   "mtime": 1796349451585,
+   "size": 974848,
+   "syncedAt": 1796353665340
+  },
+  "shelving/robe shelf_l shape.rfa": {
+   "id": "nf343",
+   "mtime": 1796353550791,
+   "size": 974848,
+   "syncedAt": 1796353665340
+  },
+  "shelving/robe shelf_straight.rfa": {
+   "id": "nf344",
+   "mtime": 1796353550478,
+   "size": 966656,
+   "syncedAt": 1796353665340
   }
  },
- "lastSync": "2026-12-04T01:11:15.309Z"
+ "lastSync": "2026-12-04T03:07:45.340Z"
 }

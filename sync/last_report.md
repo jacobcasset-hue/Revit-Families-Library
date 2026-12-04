@@ -1,21 +1,19 @@
 # Library sync report
 
-Run: 2026-12-03 23:38 UTC
+Run: 2026-12-04 01:11 UTC
 
-## Added (2)
+## Added (0)
+
+## Updated (file changed) (1)
 - Doors : AL_Boutique Corner Sliding Door (51 types)
-- Shelving : Robe Shelf_U Shape (2 types)
-
-## Updated (file changed) (0)
 
 ## Moved / renamed folder (0)
 
 ## Failed to extract (0)
 
-## Copied to the SharePoint library folder (uploads by itself) (0)
+## Copied to the SharePoint library folder (uploads by itself) (1)
+- updated Doors/A&L/AL_Boutique Corner Sliding Door.rfa
 
-## Product photo found automatically (1)
-- AL_Boutique Corner Sliding Door  <-  sync/photos
+## Product photo found automatically (0)
 
-## No product photo (card shows the plan view) - drop a picture in sync/photos/<id>.jpg to fix (1)
-- Robe Shelf_U Shape
+## No product photo (card shows the plan view) - drop a picture in sync/photos/<id>.jpg to fix (0)

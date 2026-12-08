@@ -49,35 +49,39 @@ def safe_u(v):
     return u''.join(out)
 
 
-def param_value_str(p):
+def param_value_str(p, ftype, document=None):
+    # p is a FamilyParameter: its value lives on the FamilyType, not on the parameter itself
+    if ftype is None:
+        return u""
     try:
-        st = p.StorageType
-        if st == DB.StorageType.Double:
-            try:
-                disp = p.AsValueString()
-                if disp is not None:
-                    return safe_u(disp)
-            except Exception:
-                pass
-            return safe_u(round(p.AsDouble(), 3))
-        elif st == DB.StorageType.Integer:
-            try:
-                disp = p.AsValueString()
-                if disp is not None:
-                    return safe_u(disp)
-            except Exception:
-                pass
-            return safe_u(p.AsInteger())
-        elif st == DB.StorageType.String:
-            return safe_u(p.AsString())
-        elif st == DB.StorageType.ElementId:
-            try:
-                disp = p.AsValueString()
-                return safe_u(disp) if disp is not None else u""
-            except Exception:
-                return u""
-        else:
+        if not ftype.HasValue(p):
             return u""
+        st = p.StorageType
+        if st == DB.StorageType.String:
+            return safe_u(ftype.AsString(p))
+        try:
+            disp = ftype.AsValueString(p)
+            if disp:
+                return safe_u(disp)
+        except Exception:
+            pass
+        if st == DB.StorageType.Double:
+            v = ftype.AsDouble(p)
+            return safe_u(round(v * FT_TO_MM, 1)) if v is not None else u""
+        if st == DB.StorageType.Integer:
+            v = ftype.AsInteger(p)
+            return safe_u(v) if v is not None else u""
+        if st == DB.StorageType.ElementId:
+            eid = ftype.AsElementId(p)
+            if eid is not None and document is not None and eid != DB.ElementId.InvalidElementId:
+                e = document.GetElement(eid)
+                if e is not None:
+                    try:
+                        return safe_u(e.Name)
+                    except Exception:
+                        pass
+            return u""
+        return u""
     except Exception:
         return u""
 
@@ -272,7 +276,7 @@ def process_family(entry):
             for p in type_param_defs:
                 try:
                     pname = safe_u(p.Definition.Name)
-                    pval = param_value_str(p)
+                    pval = param_value_str(p, ftype if ftype is not None else fm.CurrentType, famdoc)
                     params_list.append([pname, pval])
                 except Exception:
                     continue

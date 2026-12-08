@@ -1,25 +1,20 @@
 # Library sync report
 
-Run: 2026-12-04 03:07 UTC
+Run: 2026-12-08 05:41 UTC
 
-## Added (2)
-- Shelving : Robe Shelf_L Shape (2 types)
-- Shelving : Robe Shelf_Straight (2 types)
+## Added (1)
+- Kitchen / Glenvill Homes - Prestige : Oven - Bosch Series 8 Compact Microwave Oven CMG978NB1A (1 types)
 
-## Updated (file changed) (1)
-- Shelving : Robe Shelf_U Shape (2 types)
+## Updated (file changed) (0)
 
 ## Moved / renamed folder (0)
 
 ## Failed to extract (0)
 
-## Copied to the SharePoint library folder (uploads by itself) (3)
-- added Shelving/Robe Shelf_L Shape.rfa
-- added Shelving/Robe Shelf_Straight.rfa
-- updated Shelving/Robe Shelf_U Shape.rfa
+## Copied to the SharePoint library folder (uploads by itself) (1)
+- added Kitchen/GH Spec Families/Prestige/Oven - Bosch Series 8 Compact Microwave Oven CMG978NB1A.rfa
 
 ## Product photo found automatically (0)
 
-## No product photo (card shows the plan view) - drop a picture in sync/photos/<id>.jpg to fix (2)
-- Robe Shelf_L Shape
-- Robe Shelf_Straight
+## No product photo (card shows the plan view) - drop a picture in sync/photos/<id>.jpg to fix (1)
+- Oven - Bosch Series 8 Compact Microwave Oven CMG978NB1A
